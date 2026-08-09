@@ -1,3 +1,5 @@
+
+
 <h1 align="center">[ICLR 2026] TianQuan-S2S</h1>
 
 <p align="center">
@@ -48,10 +50,11 @@ The source code is currently not publicly released. If you need access to the co
 ## Citation
 
 ```bibtex
-@article{li2025tianquan,
+@misc{li2025tianquan,
   title={TianQuan-S2S: A Subseasonal-to-Seasonal Global Weather Model via Incorporating Climatology State},
   author={Li, Guowen and Liu, Xintong and Liu, Yang and Chen, Mengxuan and Cao, Shilei and Wang, Xuehe and Zheng, Juepeng and Zhang, Jinxiao and Liang, Haoyuan and Zhang, Lixian and Wang, Jiuke and Jin, Meng and Cheng, Hong and Fu, Haohuan},
-  journal={arXiv preprint arXiv:2504.09940},
-  year={2025}
+  year={2025},
+  howpublished={arXiv preprint arXiv:2504.09940},
+  url={https://arxiv.org/abs/2504.09940}
 }
 ```
